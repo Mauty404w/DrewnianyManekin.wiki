@@ -1,2 +1,0 @@
-
-JAkiś tekst przykładowy itp
